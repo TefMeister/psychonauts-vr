@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; one search found no fan VR mod (only the official Rhombus of Ruin); DrDecki's decomp last moved 2026-10-26 (README and one merged PR) and PsychonautsFix is unchanged since 2026-10-03. Nothing new.
+**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no fan VR mod (only the official Rhombus of Ruin). Nothing new.
+
+_Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; one search found no fan VR mod (only the official Rhombus of Ruin); DrDecki's decomp last moved 2026-10-26 (README and one merged PR) and PsychonautsFix is unchanged since 2026-10-03. Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-10-26 (estate sweep) — CHECK-IN.** Inbox empty. New public decompilation of the Steam exe (all Lua scripts byte-matched, ~30 % of engine functions) for the first-person goal, plus PsychonautsFix, a d3d9 hook that may clash with our proxy; one topic, pointer sent to the dossier._
 
