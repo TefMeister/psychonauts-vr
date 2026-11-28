@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no fan VR mod (only the official Rhombus of Ruin). Nothing new.
+**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: The other maker is found: aero177-jpg's Psychonauts-VR-Port, <https://github; pointer in engine-research/inbox/.
+
+_Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no fan VR mod (only the official Rhombus of Ruin). Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; one search found no fan VR mod (only the official Rhombus of Ruin); DrDecki's decomp last moved 2026-10-26 (README and one merged PR) and PsychonautsFix is unchanged since 2026-10-03. Nothing new._
 
