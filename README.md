@@ -1,5 +1,11 @@
 # psychonauts-vr
 
+> ### ⏸️ Paused (2026-11-25)
+>
+> **There is already a VR mod for Psychonauts: [Psychonauts VR Port](https://github.com/aero177-jpg/Psychonauts-VR-Port)** by aero177-jpg. Use that one.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Psychonauts** — a flat-to-VR modding project.
 
 Consolidated on 2026-08-30: each folder below used to be one of this project's
