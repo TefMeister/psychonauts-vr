@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: The other maker is found: aero177-jpg's Psychonauts-VR-Port, <https://github; pointer in engine-research/inbox/.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty; watch check only: the VR port's last work was on 2026-12-09; whether a newer release came with it was not checked. Nothing new for our own work.
+
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: The other maker is found: aero177-jpg's Psychonauts-VR-Port, <https://github; pointer in engine-research/inbox/._
 
 _Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no fan VR mod (only the official Rhombus of Ruin). Nothing new._
 
